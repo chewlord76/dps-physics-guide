@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chewlord76.github.io/dps-physics-guide/sitemap.xml
