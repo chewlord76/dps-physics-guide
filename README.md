@@ -1,6 +1,7 @@
 # DPS Physics Study Material — Class 12 (CBSE 042) | DPS Ruby Park Complete Notes, Derivations & Pre-Board Solutions (2026–27)
 
 > **Read the Interactive Study Guide Live:** **[https://chewlord76.github.io/dps-physics-guide/](https://chewlord76.github.io/dps-physics-guide/)**  
+> **Ray Optics Overnight Derivations Pack:** **[Web Edition](https://chewlord76.github.io/dps-physics-guide/ray-optics.html)** | **[11-Page A4 PDF](https://chewlord76.github.io/dps-physics-guide/Ray_Optics_Derivations_DPS_2026_27.pdf)**  
 > Works **100% offline** in any desktop or mobile browser (`Theory & A-R` | `Derivations` | `Edge Numericals` | `Hide Answers` self-test | `Print / PDF` | live topic & PDF-page search).
 
 ---
